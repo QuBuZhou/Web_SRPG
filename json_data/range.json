@@ -1,0 +1,50 @@
+[
+  {
+    "name": "四向",
+    "description": "上下左右相邻四格",
+    "distance_type": "manhattan",
+    "min_distance": 1,
+    "max_distance": 1,
+    "directions": "cardinal"
+  },
+  {
+    "name": "八向",
+    "description": "上下左右相邻四格以及斜向四格",
+    "distance_type": "chebyshev",
+    "min_distance": 1,
+    "max_distance": 1,
+    "directions": "all"
+  },
+  {
+    "name": "二距远程",
+    "description": "两格距离减去相邻",
+    "distance_type": "manhattan",
+    "min_distance": 2,
+    "max_distance": 2,
+    "directions": "all"
+  },
+  {
+    "name": "三距远程",
+    "description": "三格距离减去相邻",
+    "distance_type": "manhattan",
+    "min_distance": 2,
+    "max_distance": 3,
+    "directions": "all"
+  },
+  {
+    "name": "二距直线",
+    "description": "两格直线距离",
+    "distance_type": "manhattan",
+    "min_distance": 1,
+    "max_distance": 2,
+    "directions": "cardinal"
+  },
+  {
+    "name": "三距直线",
+    "description": "三格直线距离",
+    "distance_type": "manhattan",
+    "min_distance": 1,
+    "max_distance": 3,
+    "directions": "cardinal"
+  }
+]

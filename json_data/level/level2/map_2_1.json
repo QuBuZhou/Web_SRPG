@@ -1,0 +1,431 @@
+{
+  "name": "绿野魔踪",
+  "width": 13,
+  "height": 13,
+  "terrain": [
+    {
+      "x": 2,
+      "y": 3,
+      "name": "森林"
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "name": "森林"
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "name": "森林"
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "name": "森林"
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "name": "森林"
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "name": "森林"
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "name": "森林"
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "name": "森林"
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "name": "森林"
+    },
+    {
+      "x": 8,
+      "y": 7,
+      "name": "森林"
+    },
+    {
+      "x": 9,
+      "y": 7,
+      "name": "森林"
+    },
+    {
+      "x": 10,
+      "y": 7,
+      "name": "森林"
+    },
+    {
+      "x": 11,
+      "y": 7,
+      "name": "森林"
+    },
+    {
+      "x": 11,
+      "y": 8,
+      "name": "森林"
+    },
+    {
+      "x": 10,
+      "y": 8,
+      "name": "森林"
+    },
+    {
+      "x": 9,
+      "y": 8,
+      "name": "森林"
+    },
+    {
+      "x": 8,
+      "y": 8,
+      "name": "森林"
+    },
+    {
+      "x": 8,
+      "y": 6,
+      "name": "森林"
+    },
+    {
+      "x": 9,
+      "y": 6,
+      "name": "森林"
+    },
+    {
+      "x": 10,
+      "y": 6,
+      "name": "森林"
+    },
+    {
+      "x": 11,
+      "y": 6,
+      "name": "森林"
+    },
+    {
+      "x": 8,
+      "y": 1,
+      "name": "森林"
+    },
+    {
+      "x": 8,
+      "y": 2,
+      "name": "森林"
+    },
+    {
+      "x": 9,
+      "y": 2,
+      "name": "森林"
+    },
+    {
+      "x": 9,
+      "y": 1,
+      "name": "森林"
+    },
+    {
+      "x": 8,
+      "y": 3,
+      "name": "森林"
+    },
+    {
+      "x": 9,
+      "y": 3,
+      "name": "森林"
+    },
+    {
+      "x": 8,
+      "y": 4,
+      "name": "森林"
+    },
+    {
+      "x": 10,
+      "y": 3,
+      "name": "森林"
+    },
+    {
+      "x": 11,
+      "y": 3,
+      "name": "森林"
+    },
+    {
+      "x": 12,
+      "y": 4,
+      "name": "森林"
+    },
+    {
+      "x": 11,
+      "y": 4,
+      "name": "森林"
+    },
+    {
+      "x": 10,
+      "y": 4,
+      "name": "森林"
+    },
+    {
+      "x": 11,
+      "y": 0,
+      "name": "森林"
+    },
+    {
+      "x": 11,
+      "y": 1,
+      "name": "森林"
+    },
+    {
+      "x": 12,
+      "y": 1,
+      "name": "森林"
+    },
+    {
+      "x": 12,
+      "y": 0,
+      "name": "森林"
+    },
+    {
+      "x": 5,
+      "y": 8,
+      "name": "森林"
+    },
+    {
+      "x": 5,
+      "y": 9,
+      "name": "森林"
+    },
+    {
+      "x": 5,
+      "y": 10,
+      "name": "森林"
+    },
+    {
+      "x": 5,
+      "y": 11,
+      "name": "森林"
+    },
+    {
+      "x": 6,
+      "y": 11,
+      "name": "森林"
+    },
+    {
+      "x": 6,
+      "y": 10,
+      "name": "森林"
+    }
+  ],
+  "spawn_points": [
+    {
+      "x": 0,
+      "y": 11
+    },
+    {
+      "x": 0,
+      "y": 12
+    },
+    {
+      "x": 1,
+      "y": 12
+    },
+    {
+      "x": 1,
+      "y": 11
+    },
+    {
+      "x": 2,
+      "y": 11
+    },
+    {
+      "x": 2,
+      "y": 12
+    },
+    {
+      "x": 12,
+      "y": 0
+    }
+  ],
+  "key_enemy_cells": [
+    {
+      "x": 12,
+      "y": 0
+    }
+  ],
+  "round_limit": 20,
+  "units": [
+    {
+      "side": "enemy",
+      "name": "蜘蛛",
+      "piece_name": "蜘蛛",
+      "display_name": "眼镜蛇",
+      "x": 12,
+      "y": 0,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "hold",
+      "features": [
+        "林居"
+      ]
+    },
+    {
+      "side": "enemy",
+      "name": "幼蛛",
+      "piece_name": "幼蛛",
+      "display_name": "多宝鱼",
+      "x": 11,
+      "y": 0,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "passive",
+      "features": []
+    },
+    {
+      "side": "enemy",
+      "name": "幼蛛",
+      "piece_name": "幼蛛",
+      "display_name": "鲳鱼",
+      "x": 12,
+      "y": 1,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "passive",
+      "features": []
+    },
+    {
+      "side": "enemy",
+      "name": "幼蛛",
+      "piece_name": "幼蛛",
+      "display_name": "孔雀",
+      "x": 8,
+      "y": 2,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "passive",
+      "features": []
+    },
+    {
+      "side": "enemy",
+      "name": "幼蛛",
+      "piece_name": "幼蛛",
+      "display_name": "小丑鱼",
+      "x": 10,
+      "y": 4,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "passive",
+      "features": []
+    },
+    {
+      "side": "enemy",
+      "name": "爪牙",
+      "piece_name": "爪牙",
+      "display_name": "鹅",
+      "x": 4,
+      "y": 4,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "decapitation",
+      "features": []
+    },
+    {
+      "side": "enemy",
+      "name": "爪牙",
+      "piece_name": "爪牙",
+      "display_name": "鹅",
+      "x": 10,
+      "y": 7,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "decapitation",
+      "features": []
+    },
+    {
+      "side": "enemy",
+      "name": "爪牙",
+      "piece_name": "爪牙",
+      "display_name": "黑熊",
+      "x": 9,
+      "y": 6,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "decapitation",
+      "features": []
+    },
+    {
+      "side": "enemy",
+      "name": "爪牙",
+      "piece_name": "爪牙",
+      "display_name": "水母",
+      "x": 3,
+      "y": 3,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "decapitation",
+      "features": []
+    },
+    {
+      "side": "enemy",
+      "name": "郊狼",
+      "piece_name": "郊狼",
+      "display_name": "鸽子",
+      "x": 6,
+      "y": 1,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "aggressive",
+      "features": []
+    },
+    {
+      "side": "enemy",
+      "name": "郊狼",
+      "piece_name": "郊狼",
+      "display_name": "蛤蜊",
+      "x": 6,
+      "y": 5,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "aggressive",
+      "features": []
+    },
+    {
+      "side": "enemy",
+      "name": "郊狼",
+      "piece_name": "郊狼",
+      "display_name": "松鸡",
+      "x": 11,
+      "y": 5,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "aggressive",
+      "features": []
+    },
+    {
+      "side": "enemy",
+      "name": "幼蛛",
+      "piece_name": "幼蛛",
+      "display_name": "蜜袋鼯",
+      "x": 5,
+      "y": 9,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "passive",
+      "features": []
+    },
+    {
+      "side": "enemy",
+      "name": "幼蛛",
+      "piece_name": "幼蛛",
+      "display_name": "石斑鱼",
+      "x": 6,
+      "y": 10,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "passive",
+      "features": []
+    }
+  ]
+}

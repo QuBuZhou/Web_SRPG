@@ -1,0 +1,39 @@
+[
+    {
+        "name": "流血",
+        "damage_type": "锐器",
+        "description": "回合开始时受到10%生命伤害",
+        "time": 3
+    },
+    {
+        "name": "眩晕",
+        "damage_type": "钝器",
+        "description": "无法行动",
+        "time": 1
+    },
+    {
+        "name": "燃烧",
+        "damage_type": "高温",
+        "description": "受到的伤害+20%",
+        "time": 3
+    },
+    {
+        "name": "冻结",
+        "damage_type": "低温",
+        "description": "无法移动",
+        "time": 2
+    },
+    {
+        "name": "中毒",
+        "damage_type": "毒素",
+        "description": "回合开始时受到5%生命伤害，命中率、闪避率-25%",
+        "time": 2
+    },
+    {
+        "name": "混乱",
+        "damage_type": "精神",
+        "description": "不分敌我",
+        "time": 2
+    }
+]
+        

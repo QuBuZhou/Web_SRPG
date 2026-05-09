@@ -1,0 +1,69 @@
+[
+    {
+        "name": "森林",
+        "icon": "森",
+        "color": "#2f6b3e",
+        "attack_bonus": 0,
+        "defence_bonus": 10,
+        "movement_cost": 2
+    },
+    {
+        "name": "山地",
+        "icon": "山",
+        "color": "#6a6257",
+        "attack_bonus": 10,
+        "defence_bonus": 10,
+        "movement_cost": 3
+    },
+    {
+        "name": "平原",
+        "icon": "平",
+        "color": "#6c8f45",
+        "attack_bonus": 0,
+        "defence_bonus": 0,
+        "movement_cost": 1
+    },
+    {
+        "name": "堡垒",
+        "icon": "堡",
+        "color": "#6f7384",
+        "attack_bonus": 15,
+        "defence_bonus": 15,
+        "healing": 6,
+        "movement_cost": 1
+    },
+    {
+        "name": "海洋",
+        "icon": "海",
+        "color": "#2b5f9a",
+        "attack_bonus": 0,
+        "defence_bonus": 0,
+        "movement_cost": -1
+    },
+    {
+        "name": "高山",
+        "icon": "高",
+        "color": "#3d4354",
+        "attack_bonus": 0,
+        "defence_bonus": 0,
+        "movement_cost": -1
+    },
+    {
+        "name": "障碍",
+        "icon": "×",
+        "color": "#5a606d",
+        "attack_bonus": 0,
+        "defence_bonus": 0,
+        "movement_cost": -1,
+        "hp": 100
+    },
+    {
+        "name": "重型障碍",
+        "icon": "╳",
+        "color": "#4c535f",
+        "attack_bonus": 0,
+        "defence_bonus": 0,
+        "movement_cost": -1,
+        "hp": 500
+    }
+]

@@ -1,0 +1,152 @@
+{
+  "name": "初露锋芒",
+  "width": 13,
+  "height": 13,
+  "terrain": [
+    {
+      "x": 8,
+      "y": 3,
+      "name": "森林"
+    },
+    {
+      "x": 10,
+      "y": 5,
+      "name": "森林"
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "name": "山地"
+    },
+    {
+      "x": 8,
+      "y": 8,
+      "name": "山地"
+    }
+  ],
+  "spawn_points": [
+    {
+      "x": 0,
+      "y": 11
+    },
+    {
+      "x": 0,
+      "y": 12
+    },
+    {
+      "x": 1,
+      "y": 12
+    },
+    {
+      "x": 1,
+      "y": 11
+    },
+    {
+      "x": 2,
+      "y": 11
+    },
+    {
+      "x": 2,
+      "y": 12
+    }
+  ],
+  "key_enemy_cells": [
+    {
+      "x": 12,
+      "y": 0
+    }
+  ],
+  "round_limit": 20,
+  "units": [
+    {
+      "side": "enemy",
+      "name": "爪牙",
+      "x": 12,
+      "y": 0,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "hold",
+      "features": []
+    },
+    {
+      "side": "enemy",
+      "name": "爪牙",
+      "x": 5,
+      "y": 1,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "aggressive",
+      "features": []
+    },
+    {
+      "side": "enemy",
+      "name": "爪牙",
+      "x": 7,
+      "y": 5,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "aggressive",
+      "features": []
+    },
+    {
+      "side": "enemy",
+      "name": "爪牙",
+      "x": 11,
+      "y": 8,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "aggressive",
+      "features": []
+    },
+    {
+      "side": "enemy",
+      "name": "爪牙",
+      "x": 10,
+      "y": 5,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "hold",
+      "features": []
+    },
+    {
+      "side": "enemy",
+      "name": "爪牙",
+      "x": 8,
+      "y": 3,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "hold",
+      "features": []
+    },
+    {
+      "side": "enemy",
+      "name": "地精",
+      "x": 4,
+      "y": 4,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "hold",
+      "features": []
+    },
+    {
+      "side": "enemy",
+      "name": "地精",
+      "x": 8,
+      "y": 8,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "hold",
+      "features": []
+    },
+    {
+      "side": "enemy",
+      "name": "幽灵",
+      "x": 10,
+      "y": 1,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "passive",
+      "features": []
+    }
+  ]
+}

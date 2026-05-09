@@ -1,0 +1,5 @@
+{
+  "initial_gold": 30,
+  "max_units": 20,
+  "initial_allies": ["军旗", "剑士", "剑士"]
+}

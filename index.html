@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>战棋测试地图</title>
+  <link rel="stylesheet" href="./style.css?v=20260507-15" />
+</head>
+<body>
+  <section id="mainMenu" class="main-menu">
+    <div class="menu-backdrop"></div>
+    <div class="menu-card">
+      <p class="menu-kicker">战术控制台</p>
+      <h1>Web战棋指挥中心</h1>
+      <p class="menu-subtitle">选择模式并开始你的下一步部署。</p>
+      <div class="menu-actions">
+        <button id="openEditorBtn" class="menu-action menu-action-secondary" type="button">地图编辑器</button>
+        <button id="openCampaignBtn" class="menu-action menu-action-campaign" type="button">战役</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="campaignScreen" class="campaign-screen hidden">
+    <div class="campaign-shell">
+      <div class="campaign-header">
+        <div>
+          <p class="campaign-kicker">战役</p>
+          <h2>我方单位列表</h2>
+          <p class="campaign-subtitle">管理我方编队、部署出生点并开始当前关卡。</p>
+        </div>
+      </div>
+      <div class="campaign-card">
+        <div class="campaign-card-header">
+          <h3>默认编队</h3>
+          <span id="campaignRosterCount" class="campaign-capacity">0 / 20</span>
+        </div>
+        <div class="campaign-roster-controls">
+          <span class="campaign-gold">金币：<strong id="campaignGoldValue">0</strong></span>
+          <button id="campaignRecruitBtn" class="small-btn" type="button">招募王国1级（10金币）</button>
+        </div>
+        <div id="campaignRosterList" class="campaign-roster-list"></div>
+      </div>
+      <div class="campaign-card">
+        <div class="campaign-card-header">
+          <h3>当前关地图预览</h3>
+          <button id="campaignRerollMapBtn" class="small-btn" type="button">换一张地图</button>
+        </div>
+        <p id="campaignLevelName" class="campaign-map-name">加载中...</p>
+        <canvas id="campaignPreviewCanvas" class="campaign-preview-canvas" width="390" height="390"></canvas>
+        <p id="campaignMapInfo" class="campaign-map-info">-</p>
+        <p id="campaignPlacementInfo" class="campaign-map-info">先点击单位，再点击出生点进行部署。</p>
+        <button id="campaignStartLevelBtn" type="button">开始本关</button>
+      </div>
+    </div>
+  </section>
+
+  <main class="app">
+    <section class="board-panel">
+      <div class="board-header">
+        <h1 id="modeTitle">战棋测试地图（13x13）</h1>
+        <button id="backToMenuBtn" class="small-btn" type="button">返回主界面</button>
+      </div>
+      <canvas id="gameCanvas" width="832" height="832"></canvas>
+    </section>
+
+    <aside id="battlePanel" class="side-panel">
+      <div class="card">
+        <h2>回合信息</h2>
+        <p id="turnInfo">加载中...</p>
+        <div id="roundLimitProgressWrap" class="round-limit-progress hidden" aria-hidden="true">
+          <div id="roundLimitProgressText" class="round-limit-progress-text">回合 1/20</div>
+          <div class="round-limit-progress-track">
+            <div id="roundLimitProgressBar" class="round-limit-progress-bar"></div>
+          </div>
+        </div>
+        <button id="endUnitActionBtn" disabled>结束回合</button>
+      </div>
+
+      <div class="card">
+        <h2>操作说明</h2>
+        <ul>
+          <li>我方回合：点击蓝色单位显示移动范围。</li>
+          <li>点击高亮格子移动；移动后可点击相邻红色单位攻击。</li>
+          <li>所有我方单位行动完后自动进入敌方回合。</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>战斗日志</h2>
+        <div id="logBox" class="log-box"></div>
+      </div>
+    </aside>
+
+    <aside id="editorPanel" class="side-panel hidden">
+      <div class="card">
+        <h2>地图编辑器</h2>
+        <p>选择要放置的对象后，点击地图格子进行放置。</p>
+        <label for="editorType">放置类型</label>
+        <select id="editorType">
+          <option value="unit">棋子</option>
+          <option value="terrain">地形</option>
+          <option value="spawn">出生点</option>
+          <option value="key_enemy">关键敌方单位</option>
+        </select>
+        <label for="editorSide">战场归属</label>
+        <select id="editorSide">
+          <option value="ally">我方</option>
+          <option value="friend">友方</option>
+          <option value="enemy">敌方</option>
+        </select>
+        <label for="editorFaction">棋子分类</label>
+        <select id="editorFaction">
+          <option value="王国">王国</option>
+          <option value="魔物">魔物</option>
+        </select>
+        <label for="editorLevel">棋子等级</label>
+        <select id="editorLevel">
+          <option value="all">全部等级</option>
+        </select>
+        <label for="editorUnitName">棋子类型</label>
+        <select id="editorUnitName"></select>
+        <label for="editorTerrainName">地形类型</label>
+        <select id="editorTerrainName"></select>
+        <label for="editorIntent">行动意图（电脑单位）</label>
+        <select id="editorIntent">
+          <option value="aggressive">主动出击型</option>
+          <option value="passive">被动出击型</option>
+          <option value="hold">坚守型</option>
+          <option value="decapitation">斩首行动（仅敌方）</option>
+        </select>
+        <label for="editorRoundLimit">回合限制（超出判负）</label>
+        <input id="editorRoundLimit" type="number" min="1" max="999" step="1" value="20" />
+        <button id="eraseCellBtn" type="button">擦除模式：关</button>
+        <button id="editorTestBattleBtn" type="button">按当前布局测试战斗</button>
+      </div>
+
+      <div class="card">
+        <h2>保存地图</h2>
+        <label for="mapFileName">文件名</label>
+        <input id="mapFileName" type="text" value="test_map_01" />
+        <button id="saveMapBtn" type="button">保存到 json_data/testmap</button>
+        <hr />
+        <h2>读取地图</h2>
+        <p>选择此前导出的地图 JSON，载入后可继续编辑。</p>
+        <input id="loadMapFileInput" type="file" accept=".json,application/json" class="hidden" />
+        <button id="loadMapBtn" type="button">读取地图 JSON</button>
+      </div>
+    </aside>
+  </main>
+
+  <div id="unitDetailModal" class="detail-modal hidden" aria-hidden="true">
+    <div class="detail-card">
+      <div class="detail-header">
+        <h2 id="detailTitle">单位详情</h2>
+        <button id="closeDetailBtn" class="close-btn" type="button">关闭</button>
+      </div>
+      <div id="detailBody" class="detail-body"></div>
+    </div>
+  </div>
+
+  <script type="module" src="./main.js?v=20260508-86"></script>
+</body>
+</html>

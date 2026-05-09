@@ -1,0 +1,307 @@
+{
+  "name": "王国内乱",
+  "width": 13,
+  "height": 13,
+  "terrain": [
+    {
+      "x": 4,
+      "y": 6,
+      "name": "障碍",
+      "baseTerrainName": "平原"
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "name": "障碍",
+      "baseTerrainName": "平原"
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "name": "障碍",
+      "baseTerrainName": "平原"
+    },
+    {
+      "x": 7,
+      "y": 5,
+      "name": "障碍",
+      "baseTerrainName": "平原"
+    },
+    {
+      "x": 8,
+      "y": 5,
+      "name": "障碍",
+      "baseTerrainName": "平原"
+    },
+    {
+      "x": 8,
+      "y": 6,
+      "name": "障碍",
+      "baseTerrainName": "平原"
+    },
+    {
+      "x": 8,
+      "y": 8,
+      "name": "障碍",
+      "baseTerrainName": "平原"
+    },
+    {
+      "x": 8,
+      "y": 9,
+      "name": "障碍",
+      "baseTerrainName": "平原"
+    },
+    {
+      "x": 7,
+      "y": 9,
+      "name": "障碍",
+      "baseTerrainName": "平原"
+    },
+    {
+      "x": 4,
+      "y": 8,
+      "name": "障碍",
+      "baseTerrainName": "平原"
+    },
+    {
+      "x": 4,
+      "y": 9,
+      "name": "障碍",
+      "baseTerrainName": "平原"
+    },
+    {
+      "x": 5,
+      "y": 9,
+      "name": "障碍",
+      "baseTerrainName": "平原"
+    }
+  ],
+  "spawn_points": [
+    {
+      "x": 6,
+      "y": 7
+    },
+    {
+      "x": 7,
+      "y": 6
+    },
+    {
+      "x": 5,
+      "y": 6
+    },
+    {
+      "x": 5,
+      "y": 8
+    },
+    {
+      "x": 7,
+      "y": 8
+    }
+  ],
+  "key_enemy_cells": [
+    {
+      "x": 6,
+      "y": 0
+    }
+  ],
+  "round_limit": 20,
+  "units": [
+    {
+      "side": "enemy",
+      "name": "圣人",
+      "piece_name": "圣人",
+      "display_name": "土豆",
+      "x": 6,
+      "y": 0,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "hold",
+      "features": [
+        "治疗",
+        "恢复"
+      ]
+    },
+    {
+      "side": "enemy",
+      "name": "武士",
+      "piece_name": "武士",
+      "display_name": "玉米",
+      "x": 6,
+      "y": 1,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "hold",
+      "features": []
+    },
+    {
+      "side": "enemy",
+      "name": "弓手",
+      "piece_name": "弓手",
+      "display_name": "豌豆",
+      "x": 7,
+      "y": 3,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "aggressive",
+      "features": []
+    },
+    {
+      "side": "enemy",
+      "name": "弓手",
+      "piece_name": "弓手",
+      "display_name": "白玉兰",
+      "x": 5,
+      "y": 3,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "aggressive",
+      "features": []
+    },
+    {
+      "side": "enemy",
+      "name": "矛兵",
+      "piece_name": "矛兵",
+      "display_name": "凤仙花",
+      "x": 6,
+      "y": 3,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "aggressive",
+      "features": []
+    },
+    {
+      "side": "enemy",
+      "name": "矛兵",
+      "piece_name": "矛兵",
+      "display_name": "多肉玉露",
+      "x": 10,
+      "y": 7,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "aggressive",
+      "features": []
+    },
+    {
+      "side": "enemy",
+      "name": "矛兵",
+      "piece_name": "矛兵",
+      "display_name": "菖蒲",
+      "x": 2,
+      "y": 7,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "aggressive",
+      "features": []
+    },
+    {
+      "side": "enemy",
+      "name": "弓手",
+      "piece_name": "弓手",
+      "display_name": "茼蒿",
+      "x": 10,
+      "y": 6,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "aggressive",
+      "features": []
+    },
+    {
+      "side": "enemy",
+      "name": "弓手",
+      "piece_name": "弓手",
+      "display_name": "樱花",
+      "x": 10,
+      "y": 8,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "aggressive",
+      "features": []
+    },
+    {
+      "side": "enemy",
+      "name": "弓手",
+      "piece_name": "弓手",
+      "display_name": "幸福树",
+      "x": 2,
+      "y": 6,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "aggressive",
+      "features": []
+    },
+    {
+      "side": "enemy",
+      "name": "弓手",
+      "piece_name": "弓手",
+      "display_name": "番茄",
+      "x": 2,
+      "y": 8,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "aggressive",
+      "features": []
+    },
+    {
+      "side": "enemy",
+      "name": "爪牙",
+      "piece_name": "爪牙",
+      "display_name": "太平鸟",
+      "x": 5,
+      "y": 11,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "aggressive",
+      "features": []
+    },
+    {
+      "side": "enemy",
+      "name": "爪牙",
+      "piece_name": "爪牙",
+      "display_name": "麻雀",
+      "x": 7,
+      "y": 11,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "aggressive",
+      "features": []
+    },
+    {
+      "side": "enemy",
+      "name": "蝙蝠",
+      "piece_name": "蝙蝠",
+      "display_name": "草鱼",
+      "x": 6,
+      "y": 12,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "aggressive",
+      "features": [
+        "飞行"
+      ]
+    },
+    {
+      "side": "enemy",
+      "name": "剑士",
+      "piece_name": "剑士",
+      "display_name": "猕猴桃",
+      "x": 7,
+      "y": 0,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "aggressive",
+      "features": []
+    },
+    {
+      "side": "enemy",
+      "name": "剑士",
+      "piece_name": "剑士",
+      "display_name": "向日葵籽",
+      "x": 5,
+      "y": 0,
+      "hp": 300,
+      "morale": 0,
+      "ai_intent": "aggressive",
+      "features": []
+    }
+  ]
+}
